@@ -1,0 +1,18 @@
+Student Attendance Report
+Date: 13-11-2025 18:18:14
+
+Name                 | Check-in Time
+---------------------------------------------
+Gaurav Kumar         | 9:10
+Arshit Verma         | 9:11
+Shubham              | 9:13
+Naina                | 9:14
+Aadi                 | 9:15
+Miya Moto            | 9:17
+Zoro                 | 9:18
+Lufy                 | 9:19
+Sanjay               | 9:11
+Savita               | 9:20
+---------------------------------------------
+Total Present: 10
+Total Absent: 7
